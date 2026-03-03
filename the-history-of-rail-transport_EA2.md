@@ -30,6 +30,20 @@ Freight rail also adapted. Bulk commodity lines became increasingly specialised 
 
 In recent decades, rail has re-emerged as a strategic transport mode for both economic and environmental reasons. Freight rail now plays a critical role in moving export commodities, including iron ore and coal, as well as intermodal freight between ports, distribution centers, and inland terminals.
 
+**Common types of cargo transported by rail:**
+- Bulk minerals (iron ore, coal, bauxite)
+- Agricultural products (grain, sugar, cotton)
+- Intermodal container freight (consumer goods, manufactured products)
+- Industrial inputs (steel, cement, chemicals)
+- Energy and fuels (where permitted and suitable for rail movement)
+
+**Capacity planning in rail cargo transport:**
+- Forecasting demand by commodity, season, and corridor to match train paths with expected volumes
+- Coordinating train length, axle loads, and wagon availability with track and terminal constraints
+- Reducing bottlenecks through timetable optimisation, passing-loop upgrades, and improved terminal turnaround times
+- Using digital tools (real-time tracking, predictive maintenance, and network analytics) to improve reliability and asset utilisation
+- Building resilience with contingency paths and surge planning for weather events, port delays, and unplanned disruptions
+
 Western Australia and Queensland are globally known for high-capacity heavy-haul systems that move large mineral volumes with advanced train control and long consist operations. Interstate standard gauge corridors have also improved national freight connectivity, reducing some of the historic inefficiencies caused by gauge fragmentation.
 
 On the passenger side, urban rail investment has accelerated in many cities. Projects in Sydney, Melbourne, Brisbane, and Perth have expanded capacity, upgraded signaling, and added new lines to serve growing populations. Light rail has returned to several urban areas as part of broader public transport strategies.
